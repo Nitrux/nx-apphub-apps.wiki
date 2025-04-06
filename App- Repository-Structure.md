@@ -71,16 +71,6 @@ A Markdown file containing a description of the app.
 
 <Full description with paragraphs>
 
-## Features
-
-- Feature 1
-- Feature 2
-
-## Requirements
-
-- libfoo, libbar
-- Requires GPU
-
 ## Homepage
 
 [https://example.com](https://example.com)
