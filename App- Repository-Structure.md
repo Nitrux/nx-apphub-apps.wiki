@@ -82,7 +82,7 @@ A Markdown file containing a description of the app.
 
 - _This file is required to provide descriptions in a software center._
 
-> Use the option `--description-output app_description.md` in `nx-apphub-cli` when using the command `generate` to create a template file.
+> Use the option `--description-output` in `nx-apphub-cli` when using the command `generate` to create a template file.
 
 #### 1.1.3 metadata/screenshots/
 
