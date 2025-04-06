@@ -23,7 +23,7 @@ You can use `nx-apphub-cli` to generate a template.
 
 Manually review the generated files and:
 
-* Replace REPLACE-ME placeholders (like `binarypath`, `exec`).*
+* Replace REPLACE-ME placeholders (like `binarypath`, `exec`).
 * Remove any unnecessary dependencies.
 * Make sure the metadata is clean and well-structured.
 
@@ -43,7 +43,7 @@ Use the template format described in the [metadata specification](https://github
 Include at least one screenshot:
 
 * PNG format.
-* Placed in metadata/screenshots/.
+* Placed in `metadata/screenshots/`.
 * Named `screenshot_{1,2,3, etc.}.png`.
 
 ### 1.5 Step 5: Open a Pull Request
