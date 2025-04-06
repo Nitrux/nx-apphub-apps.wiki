@@ -19,7 +19,7 @@ This will ensure your contribution follows the design and structure used by the 
 
 ### 1.2 Step 2: Create the app.yml
 
-You can use `nx-apphub-cli` to generate a template.
+You can use `nx-apphub-cli` to [generate a template](https://github.com/Nitrux/nx-apphub/wiki/YAML-Configuration-Syntax).
 
 Manually review the generated files and:
 
@@ -29,7 +29,7 @@ Manually review the generated files and:
 
 ### 1.3 Step 3: Write or Edit app_description.md
 
-Use the template format described in the [metadata specification](https://github.com/Nitrux/nx-apphub/wiki/YAML-Configuration-Syntax).
+Use the template format described in the [metadata specification](https://github.com/Nitrux/nx-apphub-apps/wiki/App--Repository-Structure#112-metadataapp_descriptionmd).
 
 * Summary
 * Description

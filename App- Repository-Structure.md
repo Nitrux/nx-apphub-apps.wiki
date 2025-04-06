@@ -58,7 +58,37 @@ It includes:
 
 #### 1.1.2 metadata/app_description.md
 
-A Markdown file containing a description of the app. 
+A Markdown file containing a description of the app.
+
+```
+# <app name>
+
+## Summary
+
+<One-liner that describes the app>
+
+## Description
+
+<Full description with paragraphs>
+
+## Features
+
+- Feature 1
+- Feature 2
+
+## Requirements
+
+- libfoo, libbar
+- Requires GPU
+
+## Homepage
+
+[https://example.com](https://example.com)
+
+## License
+
+<License>
+```
 
 - _This file is required to provide descriptions in a software center._
 
