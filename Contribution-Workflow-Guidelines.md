@@ -12,8 +12,8 @@ Want to see your app available through nx-apphub-cli? Follow these steps to cont
 
 Before you begin, familiarize yourself with:
 
-* [NX AppHub CLI — What it is (and isn't)](https://github.com/Nitrux/nx-apphub/wiki)
-* [Apps Repository Structure and File Specifications](https://github.com/Nitrux/nx-apphub-apps/wiki)
+* [NX AppHub CLI — What it is (and isn't)](https://github.com/Nitrux/nx-apphub/wiki/What-is-NX-AppHub-CLI--(and-what-it-isn't))
+* [Apps Repository Structure](https://github.com/Nitrux/nx-apphub-apps/wiki/App--Repository-Structure)
 
 This will ensure your contribution follows the design and structure used by the system.
 
