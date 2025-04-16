@@ -19,7 +19,7 @@ This will ensure your contribution follows the design and structure used by the 
 
 ### 1.2 Step 2: Create the app.yml
 
-You can use `nx-apphub-cli` to [generate a template](https://github.com/Nitrux/nx-apphub/wiki/YAML-Configuration-Syntax).
+You can use `nx-apphub-cli` to [generate a template](https://github.com/Nitrux/nx-apphub/wiki/YAML-Configuration-Syntax#12-generating-a-template-yaml-to-build-an-appimage).
 
 Manually review the generated files and:
 
