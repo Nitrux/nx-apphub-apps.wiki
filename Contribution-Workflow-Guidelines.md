@@ -6,7 +6,7 @@ Please follow these rules to keep the repo consistent and maintainable.
 
 ## 1. How to Contribute an Application
 
-Want to see your app available through nx-apphub-cli? Follow these steps to contribute an application specification to the nx-apphub-apps repository.
+Want to see your app available through NX AppHub CLI? Follow these steps to contribute an application specification to the NX AppHub Apps repository.
 
 ### 1.1 Step 1: Read the Documentation
 
