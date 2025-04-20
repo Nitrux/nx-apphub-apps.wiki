@@ -71,6 +71,10 @@ A Markdown file containing a description of the app.
 
 <Full description with paragraphs>
 
+## Category
+
+<Categorization for software store>
+
 ## Homepage
 
 [https://example.com](https://example.com)
