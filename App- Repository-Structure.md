@@ -73,7 +73,7 @@ A Markdown file containing a description of the app.
 
 ## Category
 
-<Categorization for software store>
+<Categorization for software store; see table below>
 
 ## Homepage
 
@@ -83,6 +83,19 @@ A Markdown file containing a description of the app.
 
 <License>
 ```
+
+The following table provides the appropriate category selection for the metadata file.
+
+| App Category    | Naming Convention  |
+|-------------|--------------------|
+| Development | AppHub.Development |
+| Graphics    | AppHub.Graphics    |
+| Internet    | AppHub.Internet    |
+| Games       | AppHub.Games       |
+| Multimedia  | AppHub.Multimedia  |
+| Office      | AppHub.Office      |
+| System      | AppHub.System      |
+| Utilities   | AppHub.Utilities   |
 
 - _This file is required to provide descriptions in a software center._
 
