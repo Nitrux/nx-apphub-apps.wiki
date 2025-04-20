@@ -17,3 +17,8 @@
             * [1.4 Step 4: Add Screenshots](https://github.com/Nitrux/nx-apphub-apps/wiki/Contribution-Workflow-Guidelines#14-step-4-add-screenshots)
             * [1.5 Step 5: Open a Pull Request](https://github.com/Nitrux/nx-apphub-apps/wiki/Contribution-Workflow-Guidelines#15-step-5-open-a-pull-request)
             * [1.6 Step 6: Open a GitHub Issue](https://github.com/Nitrux/nx-apphub-apps/wiki/Contribution-Workflow-Guidelines#16-step-6-open-a-github-issue)
+* [FAQ](https://github.com/Nitrux/nx-apphub-apps/wiki/FAQ)
+    * [Overview](https://github.com/Nitrux/nx-apphub-apps/wiki/FAQ#overview)
+        * [1. Do the YAML files in this repository prioritize Nitrux?](https://github.com/Nitrux/nx-apphub-apps/wiki/FAQ#1-do-the-yaml-files-in-this-repository-prioritize-nitrux)
+        * [2. Is the goal of NX AppHub Apps to provide AppImages for all Linux users?](https://github.com/Nitrux/nx-apphub-apps/wiki/FAQ#2-is-the-goal-of-nx-apphub-apps-to-provide-appimages-for-all-linux-users)
+        * [3. Can I contribute a YAML file for an AppImage that also targets other distributions?](https://github.com/Nitrux/nx-apphub-apps/wiki/FAQ#3-can-i-contribute-a-yaml-file-for-an-appimage-that-also-targets-other-distributions)
