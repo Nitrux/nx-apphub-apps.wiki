@@ -24,16 +24,16 @@ Yes, as long as the resulting AppImage also works in Nitrux.
 
 NX AppHub Apps accepts contributions that may support other Linux distributions, but Nitrux compatibility is a requirement. AppImages that fail to run properly in Nitrux, even if they work elsewhere, will not be included.
 
-## 4. Why YAML files don't just download existing AppImages from upstream projects?
+## 4. Why YAML files don't just download existing AppImages or other portable binaries from upstream projects?
 
 We don't do that because that's not the goal of NX AppHub Apps.
 
-This repository doesn't aggregate third-party AppImages. Instead, it provides YAML build definitions that assemble AppBoxes — AppImages designed to work reliably on Nitrux by staging `.deb` packages into clean, reproducible AppDirs.
+This repository provides YAML build definitions that assemble AppBoxes—AppImages designed to work reliably on Nitrux by staging `.deb` packages into clean, reproducible AppDirs.
 
-Upstream AppImages are often built from the source; for evident reasons, we do not know about their build process, and these files do not prioritize Nitrux.
+Upstream AppImages and other portable programs (e.g., tarballs, static or bundled binaries) are often built from source code by their developers/maintainers/packagers; for evident reasons, we do not know about their build processes. Additionally, these files do not prioritize Nitrux.
 
 By contrast, AppBoxes are:
 
-* Built consistently from known prebuilt .deb packages.
+* Built consistently from known prebuilt `.deb` packages.
 * Provide a Nitrux-first way to use AppImages.
 * Fully reproducible via `nx-apphub-cli` using declarative YAML.
