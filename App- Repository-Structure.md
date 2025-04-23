@@ -38,7 +38,7 @@ Each application is organized in its own subdirectory named after the applicatio
 
 Each app folder contains:
 
-* An `app.yml` — the application specification
+* An `app.yml`: the application specification
 * An `metadata/` directory with:
     * `app_description.md`: written description in Markdown
     * `screenshots/`: one or more PNG images
