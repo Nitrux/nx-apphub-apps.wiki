@@ -24,7 +24,7 @@ Yes, as long as the resulting AppImage also works in Nitrux.
 
 NX AppHub Apps accepts contributions that may support other Linux distributions, but Nitrux compatibility is a requirement. AppImages that fail to run properly in Nitrux, even if they work elsewhere, will not be included.
 
-## 4. Why YAML files don't just download existing AppImages or other portable binaries from upstream projects?
+## 4. Why YAML files don't just download existing AppImages or other portable binaries from upstream developers or third-parties?
 
 We don't do that because that's not the goal of NX AppHub Apps.
 
