@@ -30,7 +30,7 @@ We don't do that because that's not the goal of NX AppHub Apps.
 
 This repository provides YAML build definitions that assemble AppBoxes—AppImages designed to work reliably on Nitrux by staging `.deb` packages into clean, reproducible AppDirs.
 
-Upstream AppImages and other portable programs (e.g., tarballs, static or bundled binaries) are often built from source code by their developers/maintainers/packagers; for evident reasons, we do not know about their build processes. Additionally, these files do not prioritize Nitrux.
+Existing AppImages and other portable programs (e.g., tarballs, static or bundled binaries) are often built from source code by their developers/maintainers/packagers; for evident reasons, we do not know about their build processes. Additionally, these files do not prioritize Nitrux.
 
 By contrast, AppBoxes are:
 
