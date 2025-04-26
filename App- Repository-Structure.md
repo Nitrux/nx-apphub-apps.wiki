@@ -54,7 +54,7 @@ It includes:
 * Repository source(s)
 * Runtime configuration (`exec`, `envvars`, etc.)
 
-> See [1.2 Generating a template YAML to build an AppImage → Nitrux/nx-apphub/wiki](https://github.com/Nitrux/nx-apphub/wiki/YAML-Configuration-Syntax#12-generating-a-template-yaml-to-build-an-appimage)
+> _See [1.2 Generating a template YAML to build an AppImage → Nitrux/nx-apphub/wiki](https://github.com/Nitrux/nx-apphub/wiki/YAML-Configuration-Syntax#12-generating-a-template-yaml-to-build-an-appimage)._
 
 #### 1.1.2 metadata/app_description.md
 
@@ -99,7 +99,7 @@ The following table provides the appropriate category selection for the metadata
 
 - _This file is required to provide descriptions in a software center._
 
-> Use the option `--description-output` in `nx-apphub-cli` when using the command `generate` to create a template file.
+> _Use the option `--description-output` in `nx-apphub-cli` when using the command `generate` to create a template file._
 
 #### 1.1.3 metadata/screenshots/
 
