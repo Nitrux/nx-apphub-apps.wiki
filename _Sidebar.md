@@ -23,3 +23,4 @@
         * [2. Is the goal of NX AppHub Apps to provide AppImages for all Linux users?](https://github.com/Nitrux/nx-apphub-apps/wiki/FAQ#2-is-the-goal-of-nx-apphub-apps-to-provide-appimages-for-all-linux-users)
         * [3. Can I contribute a YAML file for an AppImage that also targets other distributions?](https://github.com/Nitrux/nx-apphub-apps/wiki/FAQ#3-can-i-contribute-a-yaml-file-for-an-appimage-that-also-targets-other-distributions)
         * [4. Why YAML files don't just download existing AppImages or other portable binaries from upstream developers or third-parties?](https://github.com/Nitrux/nx-apphub-apps/wiki/FAQ#4-why-yaml-files-dont-just-download-existing-appimages-or-other-portable-binaries-from-upstream-developers-or-third-parties)
+        * [5. How is NX AppHub Apps different from other AppImage stores or catalogs?](https://github.com/Nitrux/nx-apphub-apps/wiki/FAQ#5-how-is-nx-apphub-apps-different-from-other-appimage-stores-or-catalogs)
