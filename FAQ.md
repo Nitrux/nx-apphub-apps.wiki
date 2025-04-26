@@ -37,3 +37,15 @@ By contrast, AppBoxes are:
 * Built consistently from known prebuilt `.deb` packages.
 * Provide a Nitrux-first way to use AppImages.
 * Fully reproducible via `nx-apphub-cli` using declarative YAML.
+
+## 5. How is NX AppHub Apps different from other AppImage stores or catalogs?
+
+Unlike traditional AppImage catalogs or centralized app stores, NX AppHub Apps doesn't distribute binaries.
+
+Instead, it distributes build specifications (YAML files) that let users build the application using trusted upstream Debian-based repositories.
+
+This approach removes:
+
+* The need to trust an unknown third party to build and host binaries
+* The maintenance burden of hosting, mirroring, or snapshotting large binary archives
+* The risk of binaries becoming outdated, broken, or compromised without user visibility
