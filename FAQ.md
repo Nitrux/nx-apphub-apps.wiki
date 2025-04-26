@@ -40,7 +40,7 @@ By contrast, AppBoxes are:
 
 ## 5. How is NX AppHub Apps different from other AppImage stores or catalogs?
 
-Unlike traditional AppImage catalogs or centralized app stores, NX AppHub Apps doesn't distribute binaries or is a link aggregator.
+Unlike traditional AppImage catalogs or centralized app stores, NX AppHub Apps doesn't distribute binaries or act as a link aggregator.
 
 Instead, it distributes build specifications (YAML files) that let users build the application using trusted upstream Debian-based repositories.
 
