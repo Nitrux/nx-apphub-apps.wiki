@@ -8,7 +8,7 @@ Yes. The curated YAML files in this repository are designed to create AppImages 
 
 These AppBoxes are guaranteed to work in Nitrux but are not guaranteed to work in other Linux distributions.
 
-While we may test these bundles in other environments (e.g., via Distrobox containers), doing so is optional and purely for formality.
+While we may test these files in other environments (e.g., via Distrobox containers), doing so is optional and purely for formality.
 
 ## 2. Is the goal of NX AppHub Apps to provide AppImages for all Linux users?
 
@@ -20,7 +20,7 @@ Supporting every Linux distribution is not within this project's scope, even if 
 
 ## 3. Can I contribute a YAML file for an AppImage that also targets other distributions?
 
-Yes, as long as the resulting bundle also works in Nitrux.
+Yes, as long as the resulting file also works in Nitrux.
 
 NX AppHub Apps accepts contributions that may support other Linux distributions, but Nitrux compatibility is a requirement. Bundles that fail to run properly in Nitrux, even if they work elsewhere, will not be included.
 
