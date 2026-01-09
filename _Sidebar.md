@@ -1,6 +1,6 @@
 * [Home](https://github.com/Nitrux/nx-apphub/wiki)
     * [Welcome to the NX AppHub Apps wiki!](https://github.com/Nitrux/nx-apphub-apps/wiki#welcome-to-the-nx-apphub-apps-wiki)
-* [App Repository Structure](https://github.com/Nitrux/nx-apphub-apps/wiki/App--Repository-Structure)
+* [App Repository Structure](https://github.com/Nitrux/nx-apphub-apps/wiki/App-Repository-Structure)
     * [Introduction](https://github.com/Nitrux/nx-apphub-apps/wiki/App--Repository-Structure#introduction)
         * [1. Directory Layout](https://github.com/Nitrux/nx-apphub-apps/wiki/App--Repository-Structure#1--directory-layout)
             * [1.1 Design Overview](https://github.com/Nitrux/nx-apphub-apps/wiki/App--Repository-Structure#11-design-overview)
