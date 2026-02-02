@@ -38,6 +38,8 @@ By contrast, AppBoxes are:
 * Provide a Nitrux-first way to use AppImages.
 * Fully reproducible via `nx-apphub-cli` using declarative YAML.
 
+You aren't trusting a black box; you are using a recipe to manufacture a trusted artifact on your own machine.
+
 ## 5. How is NX AppHub Apps different from other AppImage stores or catalogs?
 
 Unlike traditional AppImage catalogs or centralized app stores, NX AppHub Apps neither distributes binaries nor acts as a link aggregator; NX AppHub Apps is also not a store.
