@@ -1,10 +1,10 @@
 # Overview
 
-This FAQ digs into naming, usage quirks, and common confusion points. 
+This FAQ covers naming, usage quirks, and common points of confusion. 
 
 ## 1. Do the YAML files in this repository prioritize Nitrux?
 
-Yes. The curated YAML files in this repository are designed to create AppImages that prioritize Nitrux, i.e., AppBoxes.
+Yes. The curated YAML files in this repository create reproducible, sandboxed bundles, i.e., AppBoxes (Nitrux-native application bundles).
 
 These AppBoxes are guaranteed to work in Nitrux but are not guaranteed to work in other Linux distributions.
 
@@ -14,23 +14,23 @@ While we may test these files in other environments (e.g., via Distrobox contain
 
 No. NX AppHub Apps is not a universal AppImage distribution service.
 
-This project aims to provide AppBoxes—AppImages tailored for Nitrux—using curated YAML definitions. Compatibility with other distributions is incidental, not intentional.
+This project aims to provide AppBoxes (Nitrux-native application bundles) using curated YAML definitions. Compatibility with other distributions is incidental, not intentional.
 
-Supporting every Linux distribution is not within this project's scope, even if AppImages themselves are broadly compatible.
+Supporting every Linux distribution is outside this project's scope.
 
-## 3. Can I contribute a YAML file for an AppImage that also targets other distributions?
+## 3. Can I contribute a YAML file that also targets other distributions?
 
 Yes, as long as the resulting file also works in Nitrux.
 
-NX AppHub Apps accepts contributions that may support other Linux distributions, but Nitrux compatibility is a requirement. Bundles that fail to run properly in Nitrux, even if they work elsewhere, will not be included.
+NX AppHub Apps accepts contributions that may support other Linux distributions, but Nitrux compatibility is a requirement. Bundles that fail to run properly in Nitrux, even if they work elsewhere, will not be accepted.
 
-## 4. Why YAML files don't just download existing AppImages or other portable binaries from upstream developers or third-parties?
+## 4. Why don't YAML files just download existing AppImages or other portable binaries from upstream developers or third parties?
 
 We don't do that because that's not the goal of NX AppHub Apps.
 
-This repository provides YAML build definitions that assemble AppBoxes—AppImages designed to work reliably on Nitrux by staging `.deb` packages into clean, reproducible AppDirs.
+This repository provides YAML build definitions that assemble AppBoxes by staging `.deb` packages into clean, reproducible AppDirs.
 
-Existing AppImages and other portable programs (e.g., tarballs, static or bundled binaries) are often built from source code by their developers/maintainers/packagers; for evident reasons, we do not know about their build processes. Additionally, these files do not prioritize Nitrux.
+Existing AppImages and other portable programs (e.g., tarballs, with static or bundled binaries) are often built from source code by their developers/maintainers/packagers; for obvious reasons, we do not know their build processes. Additionally, these files do not prioritize Nitrux.
 
 By contrast, AppBoxes are:
 
@@ -38,11 +38,13 @@ By contrast, AppBoxes are:
 * Provide a Nitrux-first way to use AppImages.
 * Fully reproducible via `nx-apphub-cli` using declarative YAML.
 
+You aren't trusting a black box; you are using a recipe to manufacture a trusted artifact on your own machine.
+
 ## 5. How is NX AppHub Apps different from other AppImage stores or catalogs?
 
-Unlike traditional AppImage catalogs or centralized app stores, NX AppHub Apps doesn't distribute binaries or act as a link aggregator.
+Unlike traditional AppImage catalogs or centralized app stores, NX AppHub Apps neither distributes binaries nor acts as a link aggregator; NX AppHub Apps is also not a store.
 
-Instead, it distributes build specifications (YAML files) that let users build the application using trusted upstream Debian-based repositories.
+Instead, NX AppHub Apps distributes build specifications (YAML files) that enable users to build the application from trusted upstream Debian-based repositories.
 
 This approach removes:
 

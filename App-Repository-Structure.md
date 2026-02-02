@@ -2,7 +2,7 @@
 
 This page documents the directory layout and organization of the official NX AppHub CLI apps repository. This structure ensures consistency, scalability, and architecture-specific packaging for all curated AppBoxes.
 
-## 1.  Directory Layout
+## 1. Directory Layout
 
 ```
 nx-apphub-apps/
@@ -29,12 +29,12 @@ nx-apphub-apps/
 
 The `apps/` directory is the root of all application entries.
 
-Inside `apps/`, are the architecture-specific directories:
+Inside `apps/`, there are the architecture-specific directories:
 
 * `x86_64/`
 * `arm64/`
 
-Each application is organized in its own subdirectory named after the application.
+We organize applications in their own subdirectory.
 
 Each app folder contains:
 
@@ -58,7 +58,7 @@ It includes:
 
 #### 1.1.2 metadata/app_description.md
 
-A Markdown file containing a description of the app.
+A Markdown file containing an app description.
 
 ```
 # <app name>
@@ -110,5 +110,5 @@ A directory containing one or more screenshots of the application (`screenshot_1
 ## 2. Naming Convention & Rules
 
 * Application folder names must match the `name:` field in the corresponding `app.yml`.
-* The architecture (`x86_64`, `arm64`, etc.) must match the system’s target environment.
+* The architecture (`x86_64`, `arm64`, etc.) must match the system's target environment.
 * `metadata/` is optional but encouraged for curated apps.

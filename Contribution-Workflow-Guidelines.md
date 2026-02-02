@@ -15,7 +15,7 @@ Before you begin, familiarize yourself with:
 * [NX AppHub CLI → What it is (and isn't)](https://github.com/Nitrux/nx-apphub/wiki/What-is-NX-AppHub-CLI--(and-what-it-isn't))
 * [Apps Repository Structure](https://github.com/Nitrux/nx-apphub-apps/wiki/App--Repository-Structure)
 
-This will ensure your contribution follows the design and structure used by the system.
+Reading this information will ensure that your contribution adheres to the system's design and structure.
 
 ### 1.2 Step 2: Create the app.yml
 
@@ -24,7 +24,7 @@ You can use `nx-apphub-cli` to [generate a template](https://github.com/Nitrux/n
 Manually review the generated files and:
 
 * Replace REPLACE-ME placeholders (like `binarypath`, `exec`).
-* Remove any unnecessary dependencies.
+* Remove any unnecessary dependencies. The goal is a clean "overlay" that fills the gaps, not a "kitchen sink" that duplicates the OS.
 * Make sure the metadata is clean and well-structured.
 
 ### 1.3 Step 3: Write or Edit app_description.md
@@ -72,6 +72,3 @@ Body:
 ```
 
 Don't forget to link to the PR regarding the issue for traceability.
-
-
-
