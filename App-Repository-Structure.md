@@ -117,7 +117,10 @@ A directory containing one or more screenshots of the application (`screenshot_1
 
 #### 1.1.4 scripts/
 
-Some use cases require initializing background services or performing pre-launch setup before executing the main binary. For these complex workflows NX AppHub CLI supports using custom scripts.
+> [!NOTE]
+> The use of custom scripts is entirely optional. We recommend only using them for complex process initialization.
+
+Some use cases require initializing background services or performing pre-launch setup before executing the main binary. For these workflows NX AppHub CLI supports using custom scripts.
 
 These are common use-cases:
 
@@ -132,9 +135,6 @@ These are common use-cases:
 * The wrapper must have a proper shebang ( i.e., `#!/usr/bin/env bash`)
 * Use `exec` for the final command to replace the wrapper process with the main application
 * Background services should use `&` and be given initialization time with `sleep`
-
-> [!NOTE]
-> The use of custom scripts is entirely optional. We recommend only using them for complex process initialization.
 
 ## 2. Naming Convention & Rules
 
