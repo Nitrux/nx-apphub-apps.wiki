@@ -10,9 +10,8 @@ nx-apphub-apps/
     ├── arm64/
     │   ├── <app_name>/
     │   │   ├── app.yml
-    │   │   └── scripts/
-    │           └── <wrapper_script> (optional)
-    │   │   ├── <wrapper_script> (optional)
+    │   │   ├── scripts/
+    │   │   │   └── <wrapper_script> (optional)
     │   │   └── metadata/
     │   │       ├── app_description.md
     │   │       └── screenshots/
@@ -21,13 +20,14 @@ nx-apphub-apps/
     └── x86_64/
         ├── <app_name>/
         │   ├── app.yml
-    │   │   └── scripts/
-    │           └── <wrapper_script> (optional)
+        │   ├── scripts/
+        │   │   └── <wrapper_script> (optional)
         │   └── metadata/
         │       ├── app_description.md
         │       └── screenshots/
         │           └── screenshot_1.png
         └── ...
+
 ```
 
 ### 1.1 Design Overview
