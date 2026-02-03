@@ -24,7 +24,7 @@ You can use `nx-apphub-cli` to [generate a template](https://github.com/Nitrux/n
 Manually review the generated files and:
 
 * Replace REPLACE-ME placeholders (like `binarypath`, `exec`).
-* Remove any unnecessary dependencies. The goal is to fill the gaps, duplicating the OS.
+* Remove any unnecessary dependencies. The goal is to fill the gaps, not duplicate the OS.
 * Make sure the metadata is clean and well-structured.
 
 ### 1.3 Step 3: Write or Edit app_description.md
