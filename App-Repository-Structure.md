@@ -133,7 +133,7 @@ These are common use-cases:
 * Use `exec` for the final command to replace the wrapper process with the main application
 * Background services should use `&` and be given initialization time with `sleep`
 
-> ![NOTE]
+> [!NOTE]
 > The use of custom scripts is entirely optional. We recommend only using them for complex process initialization.
 
 ## 2. Naming Convention & Rules
