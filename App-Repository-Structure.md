@@ -126,8 +126,7 @@ These are common use-cases:
 
 * Desktop Environments: DEs require complex environment setup or configuration generation at runtime or need background services initialized first.
 
-> [!TIP]
-> NX AppHub CLI will copy the script(s) in the directory `scripts/` to the AppDir during the build process.
+NX AppHub CLI will copy the script(s) in the directory `scripts/` to the AppDir during the build process.
 
 * When using a wrapper, the `exec` field should point to the wrapper instead of the main binary.
 * The wrapper must calculate `$APPDIR` dynamically at runtime since the AppBox mount point varies.
