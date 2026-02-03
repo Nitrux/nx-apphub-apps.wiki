@@ -35,7 +35,8 @@ Existing AppImages and other portable programs (e.g., tarballs, with static or b
 By contrast, AppBoxes are:
 
 * Built consistently from known prebuilt `.deb` packages.
-* Provide a Nitrux-first way to use AppImages.
+* Guaranteed to work in Nitrux because they target the stack in the distribution.
+* Fully transparent in their build process and their provenance.
 * Fully reproducible via `nx-apphub-cli` using declarative YAML.
 
 You aren't trusting a black box; you are using a recipe to manufacture a trusted artifact on your own machine.
