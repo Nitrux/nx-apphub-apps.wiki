@@ -41,11 +41,17 @@ By contrast, AppBoxes are:
 
 You aren't trusting a black box; you are using a recipe to manufacture a trusted artifact on your own machine.
 
-## 5. How is NX AppHub Apps different from other AppImage stores or catalogs?
+## 5. How is NX AppHub Apps different from other AppImage stores, catalogs, or other App Stores?
 
-Unlike traditional AppImage catalogs or centralized app stores, NX AppHub Apps neither distributes binaries nor acts as a link aggregator; NX AppHub Apps is also not a store.
+NX AppHub Apps is neither a commercial "App Store" nor a graphical "Software Center."
 
-Instead, NX AppHub Apps distributes build specifications (YAML files) that enable users to build the application from trusted upstream Debian-based repositories.
+It is strictly a version-controlled repository of build instructions (YAML).
+
+* **It is not a Store:** There is no payment infrastructure, no user accounts, and no proprietary licensing mechanism.
+* **It is not a Software Center**: It acts as a library of recipes, not a catalog of products. Unlike a Software Center that serves pre-made binaries for immediate download, this repository provides the raw specifications that the CLI uses to manufacture applications locally.
+* **It is not a Link Aggregator**: It does not act as a link aggregator.
+
+NX AppHub Apps distributes build specifications (YAML files) that enable users to build the application from trusted upstream Debian-based repositories.
 
 This approach removes:
 
