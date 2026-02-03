@@ -48,7 +48,7 @@ Each app folder contains:
     * `app_description.md`: written description in Markdown
     * `screenshots/`: one or more PNG images
 * A `scripts/` directory with:
-    * (Optional) Custom startup scripts to handle complex initialization: the main binary requires background services or performs pre-launch setup before execution.
+    * (Optional) Custom startup scripts to handle complex initialization.
 
 #### 1.1.1 app.yml
 
