@@ -25,7 +25,7 @@ Yes, but with strict conditions.
 You may include additional libraries or configurations to improve portability, provided the build remains Nitrux-native.
 
 * **Allowed:** Bundling extra dependencies that might be missing on other distros (e.g., specific library versions), provided they don't conflict with Nitrux.
-* **Not Allowed**: Downgrading the build base (e.g., using ubuntu:focal or debian:oldstable) to achieve "Universal AppImage" status.1
+* **Not Allowed**: Downgrading the build base (e.g., using ubuntu:focal or debian:oldstable) to achieve "Universal AppImage" status.
 
 As stated in [NX AppHub → Are AppBoxes the same as AppImages?](https://github.com/Nitrux/nx-apphub/wiki/FAQ#2-are-appboxes-the-same-as-appimages) and [NX AppHub → Do AppBoxes work on other Linux distributions?](https://github.com/Nitrux/nx-apphub/wiki/FAQ#4-do-appboxes-work-on-other-linux-distributions), universality is not a goal. We accept incidental portability improvements, but we will reject any contribution that sacrifices the modern Nitrux stack (glibc version, compiler flags, etc.) to appease older distributions.
 
