@@ -25,7 +25,7 @@ Yes, but with strict conditions.
 You may include additional libraries or configurations to improve portability, provided the build remains Nitrux-native.
 
 * **Allowed:** Bundling extra dependencies that might be missing on other distros (e.g., specific library versions), provided they don't conflict with Nitrux.
-* **Not Allowed**: Downgrading the build base (e.g., using ubuntu:focal or debian:oldstable) to achieve "Universal AppImage" status.
+* **Not Allowed**: Downgrading the build base (e.g., using `ubuntu:focal` or `debian:oldstable`) to achieve "Universal AppImage" status.
 
 As stated in [NX AppHub → Are AppBoxes the same as AppImages?](https://github.com/Nitrux/nx-apphub/wiki/FAQ#2-are-appboxes-the-same-as-appimages) and [NX AppHub → Do AppBoxes work on other Linux distributions?](https://github.com/Nitrux/nx-apphub/wiki/FAQ#4-do-appboxes-work-on-other-linux-distributions), universality is not a goal. We accept incidental portability improvements, but we will reject any contribution that sacrifices the modern Nitrux stack (glibc version, compiler flags, etc.) to appease older distributions.
 
@@ -53,7 +53,7 @@ NX AppHub Apps is neither a commercial "App Store" nor a graphical "Software Cen
 It is strictly a version-controlled repository of build instructions (YAML).
 
 * **It is not a Store:** There is no payment infrastructure, no user accounts, and no proprietary licensing mechanism.
-* **It is not a Software Center**: It acts as a library of recipes, not a catalog of products. Unlike a Software Center that serves pre-made binaries for immediate download, this repository provides the raw specifications that the CLI uses to manufacture applications locally.
+* **It is not a Software Center**: It acts as a library of recipes, not a catalog of products. Unlike a Software Center that serves prebuilt binaries for immediate download, this repository provides the raw specifications the CLI uses to build applications locally.
 * **It is not a Link Aggregator**: It does not simply list URLs to external binaries (like GitHub Releases or developer websites). It hosts the actual source definitions (YAML) used to build the software, ensuring the application's source is the repository itself, not a third-party link.
 
 NX AppHub Apps enable users to build the application from trusted upstream Debian-based repositories.
