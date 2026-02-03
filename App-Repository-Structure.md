@@ -44,10 +44,10 @@ We organize applications in their own subdirectory.
 Each app folder contains:
 
 * An `app.yml`: the application specification
-* An `metadata/` directory with:
+* A `metadata/` directory with:
     * `app_description.md`: written description in Markdown
     * `screenshots/`: one or more PNG images
-* An `scripts/` directory with:
+* A `scripts/` directory with:
     * (Optional) Custom startup scripts to handle complex initialization: the main binary requires background services or performs pre-launch setup before execution.
 
 #### 1.1.1 app.yml
