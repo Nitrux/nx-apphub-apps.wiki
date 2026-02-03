@@ -104,7 +104,7 @@ The following table provides the appropriate category selection for the metadata
 | System      | AppHub.System      |
 | Utilities   | AppHub.Utilities   |
 
-> ![NOTE]
+> [!NOTE]
 > This file is required to provide metdata to a software center.
 > Use the option `--description-output` in `nx-apphub-cli` when using the command `generate` to create a template file.
 
