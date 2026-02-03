@@ -1,6 +1,6 @@
 # Introduction
 
-This page documents the directory layout and organization of the official NX AppHub CLI apps repository. This structure ensures consistency, scalability, and architecture-specific packaging for all curated AppBoxes.
+This page documents the directory layout and organization of the official NX AppHub Apps repository. This structure ensures consistency, scalability, and architecture-specific packaging for all curated AppBoxes.
 
 ## 1. Directory Layout
 
@@ -10,6 +10,9 @@ nx-apphub-apps/
     ├── arm64/
     │   ├── <app_name>/
     │   │   ├── app.yml
+    │   │   └── scripts/
+    │           └── <wrapper_script> (optional)
+    │   │   ├── <wrapper_script> (optional)
     │   │   └── metadata/
     │   │       ├── app_description.md
     │   │       └── screenshots/
@@ -18,6 +21,8 @@ nx-apphub-apps/
     └── x86_64/
         ├── <app_name>/
         │   ├── app.yml
+    │   │   └── scripts/
+    │           └── <wrapper_script> (optional)
         │   └── metadata/
         │       ├── app_description.md
         │       └── screenshots/
@@ -42,6 +47,8 @@ Each app folder contains:
 * An `metadata/` directory with:
     * `app_description.md`: written description in Markdown
     * `screenshots/`: one or more PNG images
+* An `scripts/` directory with:
+    * (Optional) Custom startup scripts to handle complex initialization: the main binary requires background services or performs pre-launch setup before execution.
 
 #### 1.1.1 app.yml
 
@@ -97,18 +104,41 @@ The following table provides the appropriate category selection for the metadata
 | System      | AppHub.System      |
 | Utilities   | AppHub.Utilities   |
 
-- _This file is required to provide descriptions in a software center._
-
-> _Use the option `--description-output` in `nx-apphub-cli` when using the command `generate` to create a template file._
+> ![NOTE]
+> This file is required to provide metdata to a software center.
+> Use the option `--description-output` in `nx-apphub-cli` when using the command `generate` to create a template file.
 
 #### 1.1.3 metadata/screenshots/
 
-A directory containing one or more screenshots of the application (`screenshot_1.png`, `screenshot_2.png`, etc.). 
+A directory containing one or more screenshots of the application (`screenshot_1.png`, `screenshot_2.png`, etc.).
 
-- _These are required for visual previews in a software center._
+> ![NOTE]
+> These are required for visual previews in a software center.
+
+#### 1.1.4 scripts/
+
+Some use cases require initializing background services or performing pre-launch setup before executing the main binary. For these complex workflows NX AppHub CLI supports using custom scripts.
+
+These are common use-cases:
+
+* Desktop Environments: DEs require complex environment setup or configuration generation at runtime or need background services initialized first.
+
+> [!TIP]
+> NX AppHub CLI will copy the script(s) in the directory `scripts/` to the AppDir during the build process.
+
+- When using a wrapper, the `exec` field should point to the wrapper instead of the main binary.
+* The wrapper must calculate `$APPDIR` dynamically at runtime since the AppBox mount point varies.
+* All paths within the wrapper should use `$APPDIR` to reference bundled executables.
+* The wrapper must have a proper shebang ( i.e., `#!/usr/bin/env bash`)
+* Use `exec` for the final command to replace the wrapper process with the main application
+* Background services should use `&` and be given initialization time with `sleep`
+
+> ![NOTE]
+> The use of custom scripts is entirely optional. We recommend only using them for complex process initialization.
 
 ## 2. Naming Convention & Rules
 
 * Application folder names must match the `name:` field in the corresponding `app.yml`.
 * The architecture (`x86_64`, `arm64`, etc.) must match the system's target environment.
 * `metadata/` is optional but encouraged for curated apps.
+* `scripts/` is optional.
