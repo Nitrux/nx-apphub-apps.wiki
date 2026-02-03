@@ -61,7 +61,7 @@ It includes:
 * Repository source(s)
 * Runtime configuration (`exec`, `envvars`, etc.)
 
-See [NX AppHub → Generating a template YAML to build an AppImage](https://github.com/Nitrux/nx-apphub/wiki/YAML-Configuration-Syntax#13-generating-a-template-yaml-to-build-an-appimage)._
+See [NX AppHub → Generating a template YAML to build an AppImage](https://github.com/Nitrux/nx-apphub/wiki/YAML-Configuration-Syntax#13-generating-a-template-yaml-to-build-an-appimage).
 
 #### 1.1.2 metadata/app_description.md
 
