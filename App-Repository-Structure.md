@@ -123,7 +123,7 @@ Some use cases require initializing background services or performing pre-launch
 
 These are common use-cases:
 
-* Desktop Environments: DEs require complex environment setup or configuration generation at runtime or need background services initialized first.
+* **Desktop Environments**: DEs require complex environment setup or configuration generation at runtime or need background services initialized first.
 
 NX AppHub CLI will copy the script(s) in the directory `scripts/` to the AppDir during the build process.
 
