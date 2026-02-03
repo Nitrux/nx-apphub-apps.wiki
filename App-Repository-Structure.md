@@ -126,7 +126,7 @@ These are common use-cases:
 > [!TIP]
 > NX AppHub CLI will copy the script(s) in the directory `scripts/` to the AppDir during the build process.
 
-- When using a wrapper, the `exec` field should point to the wrapper instead of the main binary.
+* When using a wrapper, the `exec` field should point to the wrapper instead of the main binary.
 * The wrapper must calculate `$APPDIR` dynamically at runtime since the AppBox mount point varies.
 * All paths within the wrapper should use `$APPDIR` to reference bundled executables.
 * The wrapper must have a proper shebang ( i.e., `#!/usr/bin/env bash`)
