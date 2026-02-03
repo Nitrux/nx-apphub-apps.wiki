@@ -51,7 +51,7 @@ It is strictly a version-controlled repository of build instructions (YAML).
 * **It is not a Software Center**: It acts as a library of recipes, not a catalog of products. Unlike a Software Center that serves pre-made binaries for immediate download, this repository provides the raw specifications that the CLI uses to manufacture applications locally.
 * **It is not a Link Aggregator**: It does not act as a link aggregator.
 
-NX AppHub Apps distributes build specifications (YAML files) that enable users to build the application from trusted upstream Debian-based repositories.
+NX AppHub Apps enable users to build the application from trusted upstream Debian-based repositories.
 
 This approach removes:
 
