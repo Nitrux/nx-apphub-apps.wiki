@@ -65,7 +65,7 @@ See [NX AppHub → Generating a template YAML to build an AppImage](https://gith
 
 #### 1.1.2 metadata/app_description.md
 
-A Markdown file containing an app description.
+A Markdown file containing an app description. This file is required to provide metadata to a software center.
 
 ```
 # <app name>
@@ -91,6 +91,9 @@ A Markdown file containing an app description.
 <License>
 ```
 
+> [!TIP]
+> Use the option `--description-output` in `nx-apphub-cli` when using the command `generate` to create a template file.
+
 The following table provides the appropriate category selection for the metadata file.
 
 | App Category    | Naming Convention  |
@@ -103,10 +106,6 @@ The following table provides the appropriate category selection for the metadata
 | Office      | AppHub.Office      |
 | System      | AppHub.System      |
 | Utilities   | AppHub.Utilities   |
-
-> [!NOTE]
-> This file is required to provide metdata to a software center.
-> Use the option `--description-output` in `nx-apphub-cli` when using the command `generate` to create a template file.
 
 #### 1.1.3 metadata/screenshots/
 
