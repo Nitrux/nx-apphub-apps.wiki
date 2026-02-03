@@ -112,7 +112,7 @@ The following table provides the appropriate category selection for the metadata
 
 A directory containing one or more screenshots of the application (`screenshot_1.png`, `screenshot_2.png`, etc.).
 
-> ![NOTE]
+> [!NOTE]
 > These are required for visual previews in a software center.
 
 #### 1.1.4 scripts/
