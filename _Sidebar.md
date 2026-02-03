@@ -7,6 +7,7 @@
                 * [1.1.1 app.yml](https://github.com/Nitrux/nx-apphub-apps/wiki/App--Repository-Structure#111-appyml)
                 * [1.1.2 metadata/app_description.md](https://github.com/Nitrux/nx-apphub-apps/wiki/App--Repository-Structure#112-metadataapp_descriptionmd)
                 * [1.1.3 metadata/screenshots/](https://github.com/Nitrux/nx-apphub-apps/wiki/App--Repository-Structure#113-metadatascreenshots)
+                * [1.1.4 scripts/](https://github.com/Nitrux/nx-apphub-apps/wiki/App-Repository-Structure#114-scripts)
             * [2. Naming Convention & Rules](https://github.com/Nitrux/nx-apphub-apps/wiki/App--Repository-Structure#2-naming-convention--rules)
 * [Contribution Workflow Guidelines](https://github.com/Nitrux/nx-apphub-apps/wiki/Contribution-Workflow-Guidelines)
     * [Introduction](https://github.com/Nitrux/nx-apphub-apps/wiki/Contribution-Workflow-Guidelines#introduction)
