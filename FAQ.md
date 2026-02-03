@@ -49,7 +49,7 @@ It is strictly a version-controlled repository of build instructions (YAML).
 
 * **It is not a Store:** There is no payment infrastructure, no user accounts, and no proprietary licensing mechanism.
 * **It is not a Software Center**: It acts as a library of recipes, not a catalog of products. Unlike a Software Center that serves pre-made binaries for immediate download, this repository provides the raw specifications that the CLI uses to manufacture applications locally.
-* **It is not a Link Aggregator**: It does not act as a link aggregator.
+* **It is not a Link Aggregator**: It does not simply list URLs to external binaries (like GitHub Releases or developer websites). It hosts the actual source definitions (YAML) used to build the software, ensuring the application's source is the repository itself, not a third-party link.
 
 NX AppHub Apps enable users to build the application from trusted upstream Debian-based repositories.
 
