@@ -8,6 +8,15 @@ Yes. The curated YAML files in this repository create reproducible, sandboxed bu
 
 These AppBoxes are guaranteed to work in Nitrux but are not guaranteed to work in other Linux distributions.
 
+For this repository, an **AppBox** means a bundle whose YAML definition complies with these baseline rules:
+
+* It stays aligned with the Nitrux packaging baseline, including the Debian/repository snapshot policy used by Nitrux.
+* It does not downgrade the build base to chase universal compatibility with unrelated distributions.
+* It uses only approved trusted repositories for curated definitions (no PPAs).
+* It follows the sandbox/runtime expectations required for curated AppBoxes.
+
+This mirrors the canonical definition in [NX AppHub FAQ → 1. Why are the files called AppBoxes?](https://github.com/Nitrux/nx-apphub/wiki/FAQ#1-why-are-the-files-called-appboxes).
+
 While we may test these files in other environments (e.g., via Distrobox containers), doing so is optional and purely for formality.
 
 ## 2. Is the goal of NX AppHub Apps to provide AppImages for all Linux users?
