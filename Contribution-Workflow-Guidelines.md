@@ -19,7 +19,7 @@ Reading this information will ensure that your contribution adheres to the syste
 
 ### 1.2 Step 2: Create the app.yml
 
-You can use `nx-apphub-cli` to [generate a template](https://github.com/Nitrux/nx-apphub/wiki/YAML-Configuration-Syntax#13-generating-a-template-yaml-to-build-an-appimage).
+You can use `nx-apphub-cli` to [generate a template](https://github.com/Nitrux/nx-apphub/wiki/YAML-Configuration-Syntax#13-generating-a-template-yaml).
 
 Manually review the generated files and:
 
@@ -52,7 +52,7 @@ Include at least one screenshot:
 
 Fork the repository and create a PR against the branch named `submissions-requests`. The pull request should conform to the following:
 
-* Adds your app to the correct architecture folder (`x86_64`, `arm64`, etc.)
+* Adds your app to the correct architecture folder (`x86_64`, `aarch64`, etc.)
 * Includes all required metadata and screenshots.
 * Builds correctly with `nx-apphub-cli`.
 
@@ -68,7 +68,7 @@ Body:
 - App name: <name>
 - Description: <short summary>
 - Distro: <ubuntu/debian/devuan/kde-neon>
-- Architecture: <x86_64 or arm64>
+- Architecture: <x86_64 or aarch64>
 - Build tested with nx-apphub-cli: [yes/no]
 - Have any notes or edge cases?
 ```

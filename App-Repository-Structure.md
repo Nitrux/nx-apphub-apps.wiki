@@ -7,7 +7,7 @@ This page documents the directory layout and organization of the official NX App
 ```
 nx-apphub-apps/
 └── apps/
-    ├── arm64/
+    ├── aarch64/
     │   ├── <app_name>/
     │   │   ├── app.yml
     │   │   ├── scripts/
@@ -37,7 +37,7 @@ The `apps/` directory is the root of all application entries.
 Inside `apps/`, there are the architecture-specific directories:
 
 * `x86_64/`
-* `arm64/`
+* `aarch64/`
 
 We organize applications in their own subdirectory.
 
@@ -63,7 +63,7 @@ It includes:
 
 For curated entries, `app.yml` must follow the canonical AppBox policy defined in [NX AppHub FAQ → 1. Why are the files called AppBoxes?](https://github.com/Nitrux/nx-apphub/wiki/FAQ#1-why-are-the-files-called-appboxes), including Nitrux baseline alignment and no PPAs.
 
-See [NX AppHub → Generating a template YAML to build an AppImage](https://github.com/Nitrux/nx-apphub/wiki/YAML-Configuration-Syntax#13-generating-a-template-yaml-to-build-an-appimage).
+See [NX AppHub → Generating a template YAML](https://github.com/Nitrux/nx-apphub/wiki/YAML-Configuration-Syntax#13-generating-a-template-yaml).
 
 #### 1.1.2 metadata/app_description.md
 
@@ -139,6 +139,6 @@ NX AppHub CLI will copy the script(s) in the directory `scripts/` to the AppDir 
 ## 2. Naming Convention & Rules
 
 * Application folder names must match the `name:` field in the corresponding `app.yml`.
-* The architecture (`x86_64`, `arm64`, etc.) must match the system's target environment.
-* `metadata/` is optional but encouraged for curated apps.
+* The architecture (`x86_64`, `aarch64`, etc.) must match the system's target environment.
+* `metadata/` is required for curated submissions.
 * `scripts/` is optional.

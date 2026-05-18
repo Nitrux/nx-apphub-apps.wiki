@@ -4,7 +4,7 @@ This FAQ covers naming, usage quirks, and common points of confusion.
 
 ## 1. Do the YAML files in this repository prioritize Nitrux?
 
-Yes. The curated YAML files in this repository create reproducible, sandboxed bundles, i.e., AppBoxes (Nitrux-native application bundles).
+Yes. The curated YAML files in this repository create reproducible bundles, i.e., AppBoxes (Nitrux-native application bundles), with runtime/sandbox policy declared in YAML.
 
 These AppBoxes are guaranteed to work in Nitrux but are not guaranteed to work in other Linux distributions.
 
