@@ -13,7 +13,7 @@ Want to see your app available through NX AppHub CLI? Follow these steps to cont
 Before you begin, familiarize yourself with:
 
 * [NX AppHub CLI → What it is (and isn't)](https://github.com/Nitrux/nx-apphub/wiki/What-is-NX-AppHub-CLI--(and-what-it-isn't))
-* [Apps Repository Structure](https://github.com/Nitrux/nx-apphub-apps/wiki/App--Repository-Structure)
+* [Apps Repository Structure](App-Repository-Structure)
 
 Reading this information will ensure that your contribution adheres to the system's design and structure.
 
@@ -31,7 +31,7 @@ Manually review the generated files and:
 
 ### 1.3 Step 3: Write or Edit app_description.md
 
-Use the template format described in the [metadata specification](https://github.com/Nitrux/nx-apphub-apps/wiki/App--Repository-Structure#112-metadataapp_descriptionmd).
+Use the template format described in the [metadata specification](App-Repository-Structure#112-metadataapp_descriptionmd).
 
 * Summary
 * Description
