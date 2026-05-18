@@ -50,7 +50,7 @@ Include at least one screenshot:
 
 ### 1.5 Step 5: Open a Pull Request
 
-Fork the repository and create a branch for your app. Then submit a pull request that:
+Fork the repository and create a PR against the branch named `submissions-requests`. The pull request should conform to the following:
 
 * Adds your app to the correct architecture folder (`x86_64`, `arm64`, etc.)
 * Includes all required metadata and screenshots.
