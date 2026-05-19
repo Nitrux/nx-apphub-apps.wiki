@@ -56,12 +56,14 @@ This YAML file defines how to build the application into an AppBox using `nx-app
 It includes:
 
 * App name and version
+* Target Nitrux version (`buildinfo.os-target`)
 * Binary path
 * Dependency list
 * Repository source(s)
 * Runtime configuration (`exec`, `envvars`, etc.)
 
 For curated entries, `app.yml` must follow the canonical AppBox policy defined in [NX AppHub FAQ → 1. Why are the files called AppBoxes?](https://github.com/Nitrux/nx-apphub/wiki/FAQ#1-why-are-the-files-called-appboxes), including Nitrux baseline alignment and no PPAs.
+Curated entries must define `buildinfo.os-target`, and it must match the host Nitrux `VERSION_ID` for `nx-apphub-cli install`/`update` to proceed.
 
 See [NX AppHub → Generating a template YAML](https://github.com/Nitrux/nx-apphub/wiki/YAML-Configuration-Syntax#13-generating-a-template-yaml).
 

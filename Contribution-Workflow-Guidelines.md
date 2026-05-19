@@ -26,6 +26,7 @@ Manually review the generated files and:
 * Replace REPLACE-ME placeholders (like `binarypath`, `exec`).
 * Remove unnecessary dependencies. The goal is to fill the gaps, not duplicate the OS (universality is not a requirement).
 * Keep `distrorepo` aligned with the same Nitrux packaging baseline (including the Debian/repository snapshot policy used by Nitrux).
+* Set `buildinfo.os-target` to the Nitrux `VERSION_ID` that the YAML targets.
 * Do not use PPAs for curated submissions.
 * Make sure the metadata is clean and well-structured.
 
