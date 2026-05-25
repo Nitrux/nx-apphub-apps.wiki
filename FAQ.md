@@ -6,7 +6,7 @@ This FAQ covers naming, usage quirks, and common points of confusion.
 
 Yes. The curated YAML files in this repository create reproducible bundles, i.e., AppBoxes (Nitrux-native application bundles), with runtime/sandbox policy declared in YAML.
 
-These AppBoxes are guaranteed to work in Nitrux but are not guaranteed to work in other Linux distributions.
+These AppBoxes are designed and tested for Nitrux, but they are not guaranteed to work in other Linux distributions.
 
 For this repository, an **AppBox** means a bundle whose YAML definition complies with these baseline rules:
 
